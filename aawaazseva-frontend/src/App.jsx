@@ -619,8 +619,7 @@ function LandingPage({ onStartSpeaking }) {
 
 
 
-const BACKEND_URL = "http://127.0.0.1:8000";
-
+const BACKEND_URL = "https://aawaazseva-backend.onrender.com";
 
 
 const GENERIC_FIELD_ORDER = ["name", "date_of_birth", "address", "aadhaar_number"];
